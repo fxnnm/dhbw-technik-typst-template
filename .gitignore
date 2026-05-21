@@ -1,0 +1,21 @@
+# Kompilierte Ausgaben
+*.pdf
+
+# Typst Cache
+.typst/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Persönliche Konfiguration (eigene Kopie von config.typ nicht einchecken,
+# falls sensible Daten wie Name oder Matrikelnummer darin stehen)
+# config.local.typ
