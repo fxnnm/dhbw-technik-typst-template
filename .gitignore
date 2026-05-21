@@ -15,6 +15,7 @@ desktop.ini
 *.swp
 *.swo
 *~
+.claude/
 
 # Persönliche Konfiguration (eigene Kopie von config.typ nicht einchecken,
 # falls sensible Daten wie Name oder Matrikelnummer darin stehen)
